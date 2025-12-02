@@ -1,5 +1,26 @@
 .App {
   text-align: center;
+  height: 100%;
+}
+
+.app__buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding-bottom: 20px;
+}
+
+.app__button {
+  width: 100px;
+  height: 20px;
+  border-radius: 5px;
+}
+
+.app__button:hover {
+  background-color: grey;
+  color: white;
+  transform: translateY(-3px)
 }
 
 .App-logo {
